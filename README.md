@@ -1,49 +1,33 @@
-FinTrack – Personal Finance Tracker
+# FinTrack – AI-Powered Expense & Income Tracker
 
-FinTrack is a web-based expense and income tracking application that helps users manage finances, monitor spending, and track budgets.
+**FinTrack** is a web-based application that helps users track income and expenses, set budgets, and monitor their financial health. The platform offers a responsive and intuitive interface for managing personal finances effectively. It also includes **AI-powered insights** to help categorize transactions and suggest smarter spending habits.
 
-Features
+## Features
+- **User Authentication:** Secure login/signup system  
+- **Dashboard:** View summaries, charts, and detailed transaction lists  
+- **Transaction Management:** Add, edit, and delete expenses and incomes  
+- **Budget Tracking:** Set monthly budgets and receive alerts for overspending  
+- **AI Insights:** Automatically categorize transactions and suggest spending improvements  
+- **Responsive Design:** Works seamlessly on desktop, tablet, and mobile devices  
 
-User authentication (login/signup)
+## Tech Stack
+- **Frontend:** Next.js, React.js, Tailwind CSS  
+- **Backend:** Node.js, Express.js  
+- **Database:** PostgreSQL  
+- **Deployment:** Vercel / Local server  
 
-Dashboard to view expenses, incomes, and summaries
+## My Contributions
+- Developed core frontend components, including the dashboard, transaction forms, and budget interface  
+- Implemented backend API endpoints and connected them to the PostgreSQL database  
+- Integrated AI functionality for automatic transaction categorization  
+- Ensured responsive design and cross-device compatibility  
+- Added data visualization features to display financial summaries and trends  
 
-Add, edit, and delete transactions
-
-Set and track monthly budgets
-
-Responsive design for desktop and mobile
-
-Tech Stack
-
-Frontend: Next.js, React.js, Tailwind CSS
-
-Backend: Node.js, Express.js
-
-Database: PostgreSQL
-
-My Contributions
-
-Developed core frontend components (Dashboard, Transaction forms, Budget tracking)
-
-Implemented backend API endpoints and database integration
-
-Ensured responsive design across devices
-
-Added data visualization for expenses and incomes
-
-How to Run
-
-Clone the repository:
-
-git clone https://github.com/YOUR-USERNAME/FinTrack.git
-
-
-Install dependencies for frontend and backend:
-
-npm install
-
-
-Start the application:
-
-npm run dev
+## How It Works
+1. User signs up or logs in.  
+2. On the dashboard, the user adds new income or expense transactions.  
+3. AI service analyzes transaction descriptions and assigns categories.  
+4. Transactions are stored in the backend database with AI-assigned categories.  
+5. Dashboard updates with summaries, charts, and budget status.  
+6. Alerts notify users if spending exceeds set budget limits.  
+7. Users can track progress and make informed financial decisions.  
